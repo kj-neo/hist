@@ -1,0 +1,8 @@
+.env
+logs/
+saida/
+cache/
+gameplays/
+musicas/
+__pycache__/
+*.pyc
